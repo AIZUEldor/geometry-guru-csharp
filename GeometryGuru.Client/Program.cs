@@ -169,8 +169,8 @@ namespace GeometryGuru.Client
             Geometry g = new Geometry();
             g.ShapeName = "To‘rtburchak";
 
-            Console.Write("a = "); g.tomon1 = double.Parse(Console.ReadLine());
-            Console.Write("b = "); g.tomon2 = double.Parse(Console.ReadLine());
+            Console.Write("a tomoni = "); g.tomon1 = double.Parse(Console.ReadLine());
+            Console.Write("b tomoni = "); g.tomon2 = double.Parse(Console.ReadLine());
 
             Console.WriteLine("1. Yuzi");
             Console.WriteLine("2. Perimetri");
